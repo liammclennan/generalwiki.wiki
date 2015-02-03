@@ -20,6 +20,15 @@ Navigation
     Ctrl-i             jump forward
     gd                 Go to Definition
 
+Navigation Study
+-------
+
+Q>>> What is the vim command for case-sensitive search?<<< A>>> /searchterm<<<
+
+Q>>> What is the vim command for case-insensitive search?<<< A>>> /\csearchterm (position of \c is not significant)<<<
+
+Q>>> Command for go to definition? <<< A>>> gd <<<
+
 Editing
 =======
 
