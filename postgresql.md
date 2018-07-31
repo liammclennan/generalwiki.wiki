@@ -27,7 +27,25 @@ GRANT readaccess TO club_reader;
 
 
 
-Creating a table for postgres.doc. 
+Creating a table
+===========
+
+```
+CREATE TABLE mytable
+(
+  id SERIAL NOT NULL,
+  name varchar(256) NOT NULL,
+  slug varchar(256) NOT NULL,
+  description text NOT NULL,
+  parent integer,
+  CONSTRAINT pk_destinations PRIMARY KEY (id),
+  CONSTRAINT fk_a_b FOREIGN KEY (parent)
+      REFERENCES some_other_table (id) MATCH SIMPLE
+      ON UPDATE NO ACTION ON DELETE NO ACTION
+)
+```
+
+
 
     create table "person" ( 
         id uuid NOT NULL PRIMARY KEY,
