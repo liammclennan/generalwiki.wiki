@@ -1,5 +1,5 @@
 Create a read-only logon user
-----------------------------
+=================
 
 ```
 -- Create a group
@@ -20,13 +20,6 @@ CREATE USER club_reader WITH PASSWORD '????????';
 GRANT readaccess TO club_reader;
 ```
 
-
-
-
-
-
-
-
 Creating a table
 ===========
 
@@ -45,16 +38,10 @@ CREATE TABLE mytable
 )
 ```
 
+NOTES
+-----
 
-
-    create table "person" ( 
-        id uuid NOT NULL PRIMARY KEY,
-        data json NOT NULL 
-    );
-
-
-Postgres uses "" to escape identifiers. e.g.
-
-    create table "user"
+* Postgres uses "" to escape identifiers. e.g. `create table "user"`
+* Use snake_case. Pascal or camel case are a disaster (require escaping). 
 
 Escaped identifier become case sensitive.
